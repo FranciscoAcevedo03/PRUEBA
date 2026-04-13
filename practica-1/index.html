@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRACTICAA-PRUEBA_1</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>EVALUACION GEMINI</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#ranking">RANKING</a></li>
+            <li><a href="#noticia">NOTICIA</a></li>                      
+            <li><a href="#contacto">CONTACTO</a></li>                             
+        </ul>
+    </nav>
+
+    <hr>
+
+    <div class="contenedor_p">
+    <main>
+        <section id="inicio">
+            <h3>¿Porque me gusta la informatica?</h3>
+            <img src="https://t3.ftcdn.net/jpg/02/74/38/28/360_F_274382882_kygWBxnBYzrcNQ6FvsRaEvMWrqdiUB35.jpg" alt="">
+            <p>Me gusta la informatica ya que siempre desde pequeño estuve relacionado con ella, jugando videojuegos, viendo videos, navegando en internet, etc.</p>
+        </section>
+
+        <br>
+        <hr>
+
+        <section id="ranking">
+            <h3>Ranking de mis videojuegos favoritos</h3>
+            <ol>
+                <li><p>League of legends</p></li>
+                <li><p>The Walking Dead 1</p></li>
+                <li><p>Valorant</p></li>
+                <li><p>Overwatch</p></li>
+                <li><p>Beyond two souls</p></li>
+            </ol>
+        </section>
+
+        <br>
+        <hr>
+
+        <section id="noticia">
+            <h2>Especialista U. de Chile analiza el impacto de los videojuegos en la salud mental adolescente</h2>
+            <p>En un país donde la hiperconectividad supera el número de habitantes, el impacto de los videojuegos en la niñez y adolescencia se ha convertido en un desafío relevante para la salud mental. Según el psicólogo Gabriel García, la clave para enfrentarlo no está en la prohibición, sino en un acompañamiento activo que permita diferenciar el uso recreativo de la patología.</p>
+        </section>
+
+        <br><br>
+        <hr>
+
+        <section id="contacto">
+            <h2>Unete a mi comunidad</h2>
+            <form action="/enviar" method="POST">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <br><br>
+
+                <label for="correo">Email:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <br><br>
+
+                <p>Genero</p>
+                <input type="radio" name="genero" id="M" value="Masculino">
+                <label for="M">Masculino</label>
+
+                <input type="radio" name="genero" id="F" value="Femenino">
+                <label for="F">Femenino</label>
+                
+                <input type="radio" name="genero" id="X" value="NoEspecifico">
+                <label for="X">Prefiero no especificar</label>
+
+                <br><br>
+                
+                <p>Videojuegos favoritos:</p>
+                <input type="checkbox" id="lol" name="juegofav" value="lol">
+                <label for="lol">League of legends</label>
+
+                <input type="checkbox" id="valo" name="juegofav" value="valo">
+                <label for="valo">Valorant</label>
+
+                <input type="checkbox" id="fort" name="juegofav" value="fort">
+                <label for="fort">Fortnite</label>
+
+                <input type="checkbox" id="rocket" name="juegofav" value="rocket">
+                <label for="rocket">Rocket League</label>
+
+                <br><br>
+
+                <label for="opinion">Ingrese su opinion</label>
+                <br>
+                <textarea name="opinion" id="opinion" rows="10" cols="50"></textarea>
+
+                <br>
+
+                <button type="submit">Enviar formulario</button>
+
+            </form>
+        </section>
+
+    </main>
+    <hr>
+    <aside id="CURIOSIDADES">
+        <h2>DATOS CURIOSOS</h2>
+        
+        <ul>
+            <li><p>No entiendo nada</p></li>
+            <li><p>No entiendo nada x2</p></li>
+            <li><p>NO SE QUE ESTOY HACIENDO GEMINI</p></li>
+            <li><p>te quiero gemini</p></li>            
+        </ul>
+
+    </aside>
+    </div>
+    <hr>
+    <footer>
+        &copy; Francisco Acevedo PRUEBA_GEMINI 2026
+    </footer>
+</body>
+</html>

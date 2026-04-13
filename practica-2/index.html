@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FanPage - Dragon Ball Z</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>DBZ FanClub</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#historia">Historia</a></li>
+            <li><a href="#personajes">Personajes</a></li>
+            <li><a href="#registro">Suscribirse</a></li>
+            <li><a href="#top_episodios">TOP Episodios</a></li>
+        </ul>
+    </nav>
+
+    <hr>
+    <div class="contenedor-principal">
+    <main>
+        <section id="historia">
+            <h2>Historia de los Saiyajin</h2>
+            <article>
+                <h3>El origen de Goku</h3>
+                <p>Goku fue enviado a la tierra para conquistarla, pero un golpe en le cabeza cambio su destino</p>
+                <p>Desde entonces, entrena para ser el mas fuerte del universo.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="personajes" class="destacado">
+            <h2>Personajes destacados</h2>
+            <img src="https://static.vecteezy.com/system/resources/previews/063/062/203/non_2x/goku-super-saiyan-with-combat-damage-free-png.png" alt="Goku en estado Super Saiyajin">
+            <p>Goku es el protagonista y el protector de la Tierra</p>
+            <h3>Lista de habilidades</h3>
+            <ul>
+                <li><p>HAMEHAMEHA</p></li>
+                <li><p>KAIOKEN</p></li>
+                <li><p>GENKIDAMA</p></li>
+            </ul>                       
+        </section>
+
+        <hr>
+
+        <section id="top_episodios">
+            <h2>Mejores episodios de la serie</h2>
+            <ol>
+                <li>
+                    <h3>Episodio 95: "¡Por fin se transforma!"</h3>
+                    <p>Goku alcanza el legendario estado de Super Saiyajin por primera vez en Namek. Un hito histórico que cambió el género shonen para siempre.</p>
+                </li>
+                <li>
+                    <h3>Episodio 184: "La muerte de un espíritu noble"</h3>
+                    <p>Gohan desata su furia ciega y llega al Super Saiyajin 2. Es el clímax emocional y visual más impactante de toda la saga de Cell.</p>
+                </li>
+                <li>
+                    <h3>Episodio 237: "El sacrificio de Vegeta"</h3>
+                    <p>El Príncipe de los Saiyajin deja de lado su orgullo y entrega su vida por sus seres queridos. La redención definitiva de uno de los mejores personajes del anime.</p>
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="registro">
+            <h2>Unete al Club</h2>
+            <form action="/enviar" method="POST">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <br><br>
+
+                <label for="correo">Email:</label>
+                <input type="email" id="correo" name="correo" required>
+                
+                <br><br>
+                
+                <label for="fecha">Tu cumpleaños:</label>
+                <input type="date" id="fecha" name="fecha">
+
+                <p><strong>¿Quien es mas fuerte?</strong></p>
+                <input type="radio" name="fuerte" id="goku_choice" value="goku">
+                <label for="goku_choice">Goku</label>
+
+                <input type="radio" name="fuerte" id="vegeta_choice" value="vegeta">
+                <label for="vegeta_choice">Vegeta</label>
+                
+                <p><strong>Sagas favoritas:</strong></p>
+                <input type="checkbox" id="freezer" name="saga" value="freezer">
+                <label for="freezer">Freezer</label>
+
+                <input type="checkbox" id="cell" name="saga" value="cell">
+                <label for="cell">Cell</label>
+
+                <input type="checkbox" id="Saiyajin" name="saga" value="Saiyajin">
+                <label for="Saiyajin">Saiyajin</label>
+
+                <br><br>
+
+                <label for="opinion">Ingrese su opinion:</label>
+                <br>
+                <textarea name="opinion" id="opinion" rows="4" cols="50"></textarea>
+
+                <hr>
+                <button type="submit">Enviar a mi nivel de pelea</button>
+            </form>
+        </section>
+        </main>
+        <aside id="curiosidades">
+            <h2>Datos Curiosos</h2>
+            <p><strong>¿Sabías que...?</strong></p>
+            <p>Akira Toriyama se inspiró en la leyenda de "Viaje al Oeste" para crear a Goku.</p>
+            <hr>
+            <p><strong>Estado:</strong> Serie Legendaria</p>
+        </aside>
+        </div>
+    <footer>
+        <p>&copy; 2026 Creado por Francisco Acevedo</p>
+    </footer>
+</body>
+</html>
